@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar Container */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 60px;
+  background-color: white; /* dark navy */
+  color: #0f172a;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Logo */
+.navbar-logo img {
+  height: 80px;
+  cursor: pointer;
+}
+
+/* Nav Links */
+.navbar-links {
+  display: flex;
+  list-style: none;
+  gap: 35px;
+}
+
+.navbar-links li a {
+  text-decoration: none;
+  color:  rgb(25, 25, 94);
+  font-size: 20px;
+  font-weight: 1000;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.navbar-links li a:hover {
+  color: #f30fe8;
+}
+
+/* Right section */
+.navbar-right {
+  display: flex;
+  align-items: center;
+}
+
+/* Button */
+.consultation-btn {
+  padding: 10px 20px;
+  background: linear-gradient(135deg,  #6366f1, #d238f8);
+  border: none;
+  border-radius: 25px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Button hover */
+.consultation-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
+}

@@ -1,0 +1,202 @@
+/* Main container */
+.contact {
+  width: 100%;
+  padding: 60px 8%;
+  background: #f9fafb;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Hero section */
+.contact-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Left section */
+.hero-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-left h1 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #162b55;
+  line-height: 1.3;
+}
+
+.hero-left h1 span {
+  color: #db25eb;
+}
+
+.hero-left p {
+  margin: 20px 0;
+  font-size: 16px;
+  color: #4b5563;
+  line-height: 1.6;
+  max-width: 500px;
+}
+
+/* Buttons */
+.contact-hero-button {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.contact-hero-button button {
+  padding: 12px 24px;
+  border-radius: 25px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Primary button */
+.btn-1 {
+  background: #eb25eb;
+  color: #fff;
+}
+
+.btn-1:hover {
+  background: #d21dd8;
+  transform: translateY(-2px);
+}
+
+/* Secondary button */
+.btn-2 {
+  background: transparent;
+  border: 2px solid #f329e2;
+  color: #eb25db;
+}
+
+.btn-2:hover {
+  background: #eb25d1;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* Right section */
+.hero-contact-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  min-width: 300px;
+}
+
+.hero-contact-right img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .contact-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-left h1 {
+    font-size: 32px;
+  }
+
+  .hero-left p {
+    margin: 15px auto;
+  }
+
+  .contact-hero-button {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+/* 🔹 Cards container */
+.contact-cards {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* 🔹 Individual card */
+.c-card {
+  background: #ffffff;
+  padding: 30px 20px;
+  text-align: center;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 🔹 Hover effect */
+.c-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* 🔹 Icon */
+.c-card-icon {
+  font-size: 42px;
+  color: #cd20e4;
+  margin-bottom: 18px;
+  transition: 0.3s;
+}
+
+/* Icon hover animation */
+.c-card:hover .c-card-icon {
+  transform: scale(1.2);
+  color: #b421e0;
+}
+
+/* 🔹 Title */
+.c-card h3 {
+  font-size: 20px;
+  color: #111827;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+/* 🔹 Description */
+.c-card p {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+/* 🔹 Optional top border animation */
+.c-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 0%;
+  background: #eb25eb;
+  transition: 0.4s;
+}
+
+.c-card:hover::before {
+  width: 100%;
+}
+
+/* 🔹 Responsive */
+@media (max-width: 992px) {
+  .contact-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .contact-cards {
+    grid-template-columns: 1fr;
+  }
+}

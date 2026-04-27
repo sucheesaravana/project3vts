@@ -1,0 +1,50 @@
+/* 🔹 Process Section */
+.process-section {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.process-section h2 {
+  font-size: 34px;
+  color: #1e1b4b;
+}
+
+.process-section p {
+  margin-top: 10px;
+  color: #6b7280;
+}
+
+/* Row */
+.process-cards {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* Card */
+.process-card {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 12px;
+  transition: all 0.6s ease;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+/* Image */
+.process-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Animation states */
+.process-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.process-card.hide {
+  opacity: 0;
+  transform: translateY(30px);
+}

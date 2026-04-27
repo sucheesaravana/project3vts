@@ -1,0 +1,652 @@
+.home {
+  padding: 60px;
+  font-family: 'Space Grotesk', sans-serif;
+  background: #f5f5f7;
+}
+
+/* 🔹 Hero Section */
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+/* Left */
+.hero-left {
+  flex: 1;
+}
+
+/* 🔥 Animated Heading */
+.hero-left h1 {
+  font-size: 52px;
+  font-weight: 700;
+  color: #1e1b4b;
+  line-height: 1.2;
+
+  animation: floatFade 4s ease-in-out infinite;
+  
+}
+
+/* Highlight */
+.hero-left span {
+  color: #ec4899;
+}
+@keyframes floatFade {
+  0% {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+
+  25% {
+    transform: translateY(-10px);
+    opacity: 0.8;
+  }
+
+  50% {
+    transform: translateY(-25px);
+    opacity: 0;   /* invisible at top */
+  }
+
+  75% {
+    transform: translateY(15px);
+    opacity: 0.6;
+  }
+
+  100% {
+    transform: translateY(0px);
+    opacity: 1;   /* visible again */
+  }
+}
+
+/* Pink highlight */
+.hero-left span {
+  color: #ec4899;
+}
+
+/* Paragraph */
+.hero-left p {
+  margin: 20px 0;
+  font-size: 16px;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.btn-primary {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #9333ea, #ec4899);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+}
+
+.btn-secondary {
+  padding: 12px 24px;
+  border-radius: 30px;
+  border: 2px solid #ec4899;
+  background: transparent;
+  color: #ec4899;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background: #ec4899;
+  color: white;
+}
+
+/* Right */
+.hero-right {
+  flex: 1;
+}
+
+.hero-right img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* 🔹 Cards Section */
+.hcard-section {
+  margin-top: 70px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.hcard {
+  background: white;
+  padding: 30px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.hcard:hover {
+  transform: translateY(-8px);
+}
+
+.hcard h3 {
+  font-size: 40px;
+  color: #9333ea;
+  margin-bottom: 8px;
+}
+
+.hcard p {
+  color: #6b7280;
+}
+
+/* 🔥 Animation Keyframes */
+@keyframes floatText {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+/* 🔹 Premium Section */
+.premium-section {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.premium-section h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1e1b4b;
+}
+
+.premium-section p {
+  margin-top: 10px;
+  color: #6b7280;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Grid Layout (3 x 2) */
+.premium-cards {
+  margin-top: 50px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* Card */
+.premium-card {
+  background: #f9fafb;
+  padding: 35px 25px;
+  border-radius: 20px;
+  text-align: left;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.premium-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Icon Circle */
+.icon {
+  width: 60px;
+  height: 60px;
+  background: #a787dd;
+  color: #7c3aed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* Title */
+.premium-card h3 {
+  font-size: 20px;
+  color: #1e1b4b;
+  margin-bottom: 10px;
+}
+
+/* Description */
+.premium-card p {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 2;
+}
+/* 🔹 Why Section */
+.why-section {
+  margin-top: 80px;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+/* Left Image */
+.why-left {
+  flex: 1;
+}
+
+.why-left img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+/* Right Content */
+.why-right {
+  flex: 1;
+}
+
+.why-right h3 {
+  font-size: 32px;
+  color: #1e1b4b;
+  margin-bottom: 15px;
+}
+
+.why-right p {
+  color: #6b7280;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* List Styling */
+.why-right ul {
+  list-style: none;
+  padding: 0;
+}
+
+.why-right li {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #374151;
+  position: relative;
+  padding-left: 25px;
+}
+
+/* Custom bullet (tick style) */
+.why-right li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #ec4899;
+  font-weight: bold;
+}
+.featured-section {
+  background: #eceaf6;
+  padding: 60px 80px;
+  text-align: center;
+}
+
+.featured-section h2 {
+  font-size: 28px;
+  color: #2c2c54;
+  margin-bottom: 10px;
+}
+
+.featured-section p {
+  color: #6b7280;
+  margin-bottom: 40px;
+  font-size: 15px;
+}
+
+/* Cards Layout */
+.featured-cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Card */
+.featured-card {
+  background: #f8f8fc;
+  padding: 30px;
+  border-radius: 20px;
+  width: 320px;
+  text-align: left;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  transition: 0.3s ease;
+}
+
+.featured-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(124, 58, 237, 0.2);
+}
+
+/* 🔥 Gradient Circle Icon (THIS is key) */
+.icon-circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #9333ea, #ec4899);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.icon-circle svg {
+  color: white;
+  font-size: 24px;
+}
+
+/* Text */
+.featured-card h3 {
+  font-size: 20px;
+  color: #2c2c54;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.featured-card p {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 2;
+  margin-bottom: 20px;
+}
+
+/* Learn More */
+.learn-more {
+  color: #7c3aed;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.learn-more:hover {
+  transform: translateX(5px);
+}
+
+/* Section */
+.testimonial-section {
+  text-align: center;
+  padding: 60px 20px;
+}
+.testimonial-section h2{
+  color:#7c3aed;
+  font-size: 40px;
+}
+.testimonial-section p{
+  color: #747272;
+  line-height: 2;
+}
+/* Cards container */
+.testimonial-cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+/* Individual card */
+.testimonial-card {
+  flex: 1 1 300px; /* responsive base width */
+  max-width: 350px;
+  min-height: 220px;
+
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* keeps layout balanced */
+  transition: transform 0.3s ease;
+}
+
+/* Hover effect */
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Optional dashed style */
+.testimonial-card.dashed {
+  border: 2px dashed  #f107a3 ;
+  box-shadow: none;
+}
+
+/* Quote text */
+.quote {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Client section (image left, text right) */
+.client {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Image */
+.client img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Name */
+.client h4 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Role */
+.client span {
+  font-size: 13px;
+  color: gray;
+}
+/* Container */
+.contact-container {
+  display: flex;
+  gap: 40px;
+  padding: 60px 80px;
+  background: #f5f3f9;
+  flex-wrap: wrap;
+}
+
+/* LEFT SIDE */
+.contact-left {
+  flex: 1;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.contact-left h2 {
+  margin-bottom: 20px;
+  color: rgb(21, 21, 73);
+
+}
+
+.contact-left form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-left label {
+  margin: 10px 0 5px;
+  font-weight: 500;
+}
+
+.contact-left input {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #eee6f3;
+  outline: none;
+}
+
+.contact-left button {
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #7b2ff7, #f107a3);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* RIGHT SIDE */
+.contact-right {
+  flex: 1;
+}
+
+.contact-right h2 {
+  margin-bottom: 20px;
+  color: rgb(21, 21, 73);
+}
+
+/* Info items */
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.h-icon {
+  color: #7b2ff7;
+  font-size: 20px;
+  margin-top: 5px;
+}
+
+.info-item h4 {
+  margin: 0;
+}
+
+.info-item p {
+  margin: 3px 0 0;
+  color: #555;
+}
+
+/* Image */
+.contact-image img {
+  width: 100%;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    padding: 30px;
+  }
+}
+
+/* Section */
+.h-featured-section {
+  background: #eceaf6;
+  padding: 60px 80px;
+  text-align: center;
+}
+
+.h-featured-section h2 {
+  font-size: 28px;
+  color: #2c2c54;
+  margin-bottom: 10px;
+}
+
+.h-featured-section > p {
+  color: #6b7280;
+  margin-bottom: 40px;
+  font-size: 15px;
+}
+
+/* Cards Layout */
+.h-featured-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Card */
+.h-featured-card {
+  background: #ffffff;
+  border-radius: 18px;
+  width: 320px;
+  overflow: hidden;
+  text-align: left;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+  transition: 0.3s ease;
+  padding-bottom: 20px;
+}
+
+.h-featured-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(124, 58, 237, 0.2);
+}
+
+/* Image */
+.h-featured-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Button Tag */
+.h-featured-card button {
+  margin: 20px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  background:  #7c3aed;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: default;
+}
+
+/* Title */
+.h-featured-card p {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2c2c54;
+  margin: 0 20px 10px;
+}
+
+/* Link */
+.h-featured-card span {
+   padding: 10px 20px;
+  border-radius: 15px;
+  border: 2px solid  rgb(131, 58, 214);
+  background: transparent;
+  color: rgb(131, 58, 214);
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-left: 20px;
+}
+
+.h-featured-card span:hover {
+  transform: translateX(6px);
+}

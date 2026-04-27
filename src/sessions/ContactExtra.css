@@ -1,0 +1,188 @@
+/* 🔹 Container */
+.contact-extra {
+  margin-top: 80px;
+}
+
+/* 🔹 Form */
+.contact-form-box {
+  background: #fff;
+  padding: 40px;
+  border-radius: 16px;
+  max-width: 700px;
+  margin: auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.contact-form-box h2 {
+  color: #7c3aed;
+  margin-bottom: 10px;
+  font-size: 40px;
+}
+
+.contact-form-box p {
+  color: #cb57ee;
+  margin-bottom: 25px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.contact-form-box input,
+.contact-form-box textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+textarea {
+  height: 120px;
+}
+
+.gradient-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 600;
+  background: linear-gradient(90deg, #7c3aed, #ec4899);
+  cursor: pointer;
+}
+
+/* 🔹 Why Section */
+.why-contact {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.why-contact h2 {
+  color: #7c3aed;
+  font-size: 35px;
+}
+
+.why-contact p {
+  color: #6b7280;
+  margin-bottom: 30px;
+  margin-top: 1%;
+  line-height: 1.5;
+}
+
+/* 🔹 Why Cards */
+.why-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* 🔹 Card */
+.why-card {
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  transition: 0.3s;
+}
+
+.why-card:hover {
+  transform: translateY(-8px);
+}
+
+/* 🔹 Icon box (matches your Figma look) */
+.why-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 15px;
+  border-radius: 12px;
+  background: #eef2ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 🔹 Icon */
+.why-icon svg {
+  font-size: 26px;
+  color: #7c3aed;
+}
+
+/* 🔹 Text */
+.why-card h4 {
+  font-size: 16px;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.why-card p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* 🔹 Responsive */
+@media (max-width: 992px) {
+  .why-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .why-cards {
+    grid-template-columns: 1fr;
+  }
+}
+/* 🔹 FAQ */
+.faq-section {
+  margin-top: 80px;
+}
+
+.faq-section h2 {
+  text-align: center;
+  color: #7c3aed;
+  margin-bottom: 30px;
+  font-size: 35px;
+}
+
+.faq-item {
+  background: #fff;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  padding: 15px 20px;
+  color: #7c3aed;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  border-color: #cb57ee;
+  border-width: 20px;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+ color: #7c3aed;
+}
+
+.faq-answer {
+  margin-top: 10px;
+  color: #7c3aed;
+}
+
+/* 🔹 Responsive */
+@media (max-width: 992px) {
+  .why-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 500px) {
+  .why-cards {
+    grid-template-columns: 1fr;
+  }
+}
