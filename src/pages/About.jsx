@@ -157,7 +157,7 @@ const About = () => {
         <div className="grid">
           {services.map((item, i) => (
             <div className="card" key={i}>
-             <div className="icon">{item.icon}</div>
+             <div className="iicon">{item.icon}</div>
               <h3>{item.title}</h3>
               <p>{item.desc}</p>
             </div>
